@@ -1,0 +1,12 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background: #0f1923;
+  color: #ece8e1;
+  min-height: 100vh;
+}
+a { color: #ff4655; text-decoration: none; }
+a:hover { color: #ff6b77; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #1a2634; }
+::-webkit-scrollbar-thumb { background: #ff4655; border-radius: 4px; }
